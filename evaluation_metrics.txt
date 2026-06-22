@@ -1,0 +1,12 @@
+MODEL EVALUATION RESULTS
+
+
+Algorithm: Logistic Regression
+
+Accuracy  : 0.8755020080321285
+Precision : 0.9931623931623932
+Recall    : 0.8288159771754636
+F1 Score  : 0.9035769828926905
+
+Conclusion:
+The model performs well in predicting advertisement clicks.
